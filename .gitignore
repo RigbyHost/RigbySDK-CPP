@@ -1,0 +1,12 @@
+/build/
+/cmake-build-*/
+*.o
+*.obj
+*.pdb
+*.exe
+*.dll
+*.so
+*.dylib
+.DS_Store
+.vscode/
+.idea/
